@@ -1,0 +1,8 @@
+# Plain text mode rules.
+# This file is intentionally sparse — plain text dictation needs minimal transformation.
+# Add your own shortcuts here, e.g.:
+#
+#   - trigger: "my email"
+#     replace: "you@example.com"
+
+rules: []

@@ -1,0 +1,41 @@
+# Terminal mode rules — applied after global rules.
+# Useful for shell commands, paths, and operators.
+
+rules:
+  # Redirection and pipes
+  - trigger: "redirect"
+    replace: ">"
+  - trigger: "append"
+    replace: ">>"
+  - trigger: "redirect error"
+    replace: "2>"
+  - trigger: "redirect all"
+    replace: "&>"
+  - trigger: "background"
+    replace: "&"
+  - trigger: "and and"
+    replace: "&&"
+  - trigger: "or or"
+    replace: "||"
+
+  # Path shortcuts
+  - trigger: "dollar sign"
+    replace: "$"
+  - trigger: "tilde slash"
+    replace: "~/"
+  - trigger: "dot slash"
+    replace: "./"
+  - trigger: "dot dot slash"
+    replace: "../"
+  - trigger: "dev null"
+    replace: "/dev/null"
+
+  # Common flags
+  - trigger: "flag recursive"
+    replace: "-r"
+  - trigger: "flag force"
+    replace: "-f"
+  - trigger: "flag verbose"
+    replace: "-v"
+  - trigger: "flag all"
+    replace: "-a"
